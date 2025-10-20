@@ -5,6 +5,41 @@ git config --global user.password=""
 #to get the status 
 git status
 
+#to create new directory 
+mkdir directory name
+
+#to remove the directory
+rmdir directory
+
+#to create file
+touch filename.extension
+
+# to remove file
+rm filename.extension
+
+#to check current path 
+pwd 
+
+#to go back in previous directory or file
+cd ..
+
+#to go in particular file or directory
+cd file name
+
+#to check list of file
+ls
+
+#to save files in stash 
+git stash
+
+#to initialize empty git repository
+git init
+
+#to get stash file back
+git stash pop
+
+
+
 #to get logs
 git log
 
@@ -36,7 +71,7 @@ git revert head
 git reset --force commitId 
 
 #If you have file with spaces write the file in double quote
-
+git add 'java notes'
 #to check diff with previous commit and untracked file 
 git diff 
 
