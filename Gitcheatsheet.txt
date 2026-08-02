@@ -19,7 +19,7 @@ rm filename.extension
 
 #to check current path 
 pwd 
-
+git stash
 #to go back in previous directory or file
 cd ..
 
